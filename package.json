@@ -1,0 +1,43 @@
+{
+  "name": "shoresquad",
+  "version": "1.0.0",
+  "description": "Rally your crew, track weather, and hit the next beach cleanup with our dope map app!",
+  "main": "index.html",
+  "scripts": {
+    "start": "live-server --port=5500 --host=localhost --open=/index.html",
+    "dev": "live-server --port=5500 --host=localhost --open=/index.html --watch=css,js",
+    "build": "echo 'Build process for production deployment'",
+    "test": "echo 'Tests will be added in future versions'",
+    "format": "prettier --write *.html css/*.css js/*.js",
+    "lint": "eslint js/*.js"
+  },
+  "keywords": [
+    "beach-cleanup",
+    "environmental",
+    "community",
+    "social-impact",
+    "youth",
+    "sustainability",
+    "ocean-conservation"
+  ],
+  "author": "ShoreSquad Team",
+  "license": "MIT",
+  "homepage": "https://shoresquad.app",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/shoresquad/website.git"
+  },
+  "devDependencies": {
+    "live-server": "^1.2.2",
+    "prettier": "^3.0.0",
+    "eslint": "^8.0.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not ie <= 11"
+  ]
+}
